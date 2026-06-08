@@ -144,7 +144,7 @@ function Checkout() {
                     </div>
 
                     <button type="submit" className="btn btn-primary btn-block btn-submit-order">
-                        🚀 Xác nhận thanh toán đơn hàng (${cartTotal.toFixed(2)})
+                        🚀 Xác nhận thanh toán hoàn tất (${cartTotal.toFixed(2)})
                     </button>
                 </form>
 
